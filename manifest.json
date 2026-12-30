@@ -1,0 +1,117 @@
+{
+  "project": "网络系统安全离线教材（多仓库分发）",
+  "owner": "chy6777",
+  "branch": "main",
+  "main_repo": "network-system-security-book",
+  "part_size_bytes": 47185920,
+  "total_source_files": 513,
+  "total_source_bytes": 1579289514,
+  "repositories": {
+    "network-system-security-book": {
+      "url": "https://github.com/chy6777/network-system-security-book",
+      "description": "《网络系统安全》离线图文教材主项目：全文/章节/习题/插图，附多仓库下载、单文件下载与大文件分片合并脚本（仅供个人学习，版权归原作者与出版社所有）",
+      "payload_files": 488,
+      "source_bytes": 90645674
+    },
+    "network-system-security-book-videos-01": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-01",
+      "description": "《网络系统安全》配套视频离线备份（第 1/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 371096763
+    },
+    "network-system-security-book-videos-02": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-02",
+      "description": "《网络系统安全》配套视频离线备份（第 2/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 8,
+      "source_bytes": 373376436
+    },
+    "network-system-security-book-videos-03": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-03",
+      "description": "《网络系统安全》配套视频离线备份（第 3/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 5,
+      "source_bytes": 370921363
+    },
+    "network-system-security-book-videos-04": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-04",
+      "description": "《网络系统安全》配套视频离线备份（第 4/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 373249278
+    }
+  },
+  "files": [
+    {
+      "path": "assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4",
+      "size": 162906647,
+      "sha256": "ab7661032e38d0ba4e4ec45d0227c340169d71282342a8feedbd42a8e0270b79",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part001",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part002",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part003",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part004"
+      ],
+      "part_sha256": [
+        "581a9cd52bb3bb0fc500e2a73a3076bf1591bf02eb772d2f4346bc3a8e368fe0",
+        "90084807b18785a932864fb6316583013b8240b902190fbc66e9fc3591516e83",
+        "d3ac32545217612f7a6b99db204afc90f46b5a31428b6e7a81eaf67193a04b71",
+        "df666ef2be0f968925d12526ddd93ab498f77b30e81581f175b1e8caa8d84dab"
+      ]
+    },
+    {
+      "path": "assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4",
+      "size": 190422755,
+      "sha256": "07f6a45fd0621ae1fbffcdfdbba9149c820608a29818df4132d4dbd08fff35ac",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part001",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part002",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part003",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part004",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part005"
+      ],
+      "part_sha256": [
+        "691f475d70df3dac75d84d3d70c7bb0ef84888fef5c369b1bd451350f6754394",
+        "3fe8319fe6b8eee2bd46a69fc0bb2780b06d2ba237a6b6c5f5b745e81abd18d1",
+        "6997836fd4b89fd9b34eeaa904613f0d8264c09915a65de01f237841c64d5b81",
+        "a5cd123f5d10fcb7c286b5fe7312b3ec668fd669fd09c229813cc949ceefec63",
+        "e6c1f54b9bb2cad55f5393308cf003b3e55ba0b0dc312a40d7208492eeaaa741"
+      ]
+    },
+    {
+      "path": "assets/videos/09-视频4-1-ARP欺骗攻击示例动画-视频4-1-ARP欺骗攻击示例动画.mp4",
+      "size": 3548611,
+      "sha256": "198fd34a735d5adc898357813117048eca1f0e84a065b9efd2b2b2ff9b1c0e6c",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/09-视频4-1-ARP欺骗攻击示例动画-视频4-1-ARP欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/12-视频4-4-域名欺骗攻击示例动画-视频4-4-域名欺骗攻击示例动画.mp4",
+      "size": 8595415,
+      "sha256": "86b5015587fcf35cbfbda1c3628eeafffce81a4d1446a9ca8bd858435749c0b9",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/12-视频4-4-域名欺骗攻击示例动画-视频4-4-域名欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/13-视频4-5-生成树欺骗攻击示例动画-视频4-5-生成树欺骗攻击示例动画.mp4",
+      "size": 2480848,
+      "sha256": "3c450b0d431d1a83b2b1d6da4497292824e4c4a615f1e1dce3535394c3dbde47",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/13-视频4-5-生成树欺骗攻击示例动画-视频4-5-生成树欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/16-视频5-2-TLS记录协议封装过程动画-视频5-2-TLS记录协议封装过程动画.mp4",
+      "size": 5295002,
+      "sha256": "9adea27ff4d25c1c80e97ad343214da7bd262ff235b314a6405aea99d7b6b1ed",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/16-视频5-2-TLS记录协议封装过程动画-视频5-2-TLS记录协议封装过程动画.mp4"
+    }
+  ]
+}
